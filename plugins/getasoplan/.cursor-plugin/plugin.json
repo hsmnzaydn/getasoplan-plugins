@@ -1,0 +1,22 @@
+{
+  "name": "getasoplan",
+  "description": "App Store and Google Play ASO with your own AI agent: keyword and competitor research, store text drafts, and nothing sent without your approval.",
+  "version": "1.0.0",
+  "author": {
+    "name": "getasoplan",
+    "email": "info@applixus.com"
+  },
+  "repository": "https://github.com/hsmnzaydn/getasoplan-plugins",
+  "license": "UNLICENSED",
+  "keywords": [
+    "aso",
+    "app-store-optimization",
+    "app-store",
+    "google-play",
+    "keywords",
+    "mcp"
+  ],
+  "homepage": "https://getasoplan.com/?utm_source=cursor&utm_medium=plugin",
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

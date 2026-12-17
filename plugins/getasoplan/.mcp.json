@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "getasoplan": {
+      "type": "http",
+      "url": "https://getasoplan.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "getasoplan",
+  "owner": {
+    "name": "getasoplan",
+    "email": "info@applixus.com"
+  },
+  "plugins": [
+    {
+      "name": "getasoplan",
+      "source": "./plugins/getasoplan",
+      "description": "App Store and Google Play ASO with your own AI agent: keyword and competitor research, store text drafts, and nothing sent without your approval."
+    }
+  ],
+  "description": "Connect your AI agent to getasoplan for App Store and Google Play ASO."
+}
