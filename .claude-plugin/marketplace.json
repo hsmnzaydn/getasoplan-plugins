@@ -8,7 +8,7 @@
     {
       "name": "getasoplan",
       "source": "./plugins/getasoplan",
-      "description": "App Store and Google Play ASO with your own AI agent: keyword and competitor research, store text drafts, and nothing sent without your approval."
+      "description": "App Store and Google Play ASO with your AI agent: country-specific keyword research, localized listing and creative planning, growth audits, and approval before any store write."
     }
   ],
   "description": "Connect your AI agent to getasoplan for App Store and Google Play ASO."
